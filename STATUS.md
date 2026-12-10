@@ -76,12 +76,21 @@ FREE; no fee payment is needed.
 - Quota checked 10 Dec 2026 ~14:25 WIB: can_submit=true, day cap 5,
   taken 0.
 
-## Submission (to be filled by parent after submit)
+## Submission — SUBMITTED 10 Dec 2026 14:58:51 WIB
 
-- Submission id: —
-- Bundle sha256: —
-- Final commit SHA: —
-- Verified via GET /api/submissions/<id>: —
+- Submission id: 01a25ef6-5469-7354-ac87-dd4820ce1709
+- Name (site-assigned): Patient Sextant YD85D
+- Bundle sha256: 5dc22a34fe447e73fbf99eb7da7a35d4b9d0fb189ccb9cfeefd11c2d245e27d0
+  (file /tmp/crest-bundle.tar.gz, 524,391 bytes)
+- Final commit SHA: 5ce89047808290f3c456c47b4ee0cafa643885b8
+- HEAD-commit grade: action log MATCHES worktree grade
+  (aabe3c73fe6797826ee21524909c9b074f3f66a287cb114f2968a718bb91fc6c),
+  net 917,626,980 lamports, 210 fills, L1 reproduced.
+- Check: 16 passed, 0 failed, 4 skipped, 5 checked at submission.
+- Verified via GET /api/submissions/01a25ef6-5469-7354-ac87-dd4820ce1709:
+  status running, error null, commit matches.
+- Do NOT resubmit while status is preparing/running/grading_backlog
+  and error is null. Only a final win is reported to Sendy.
 
 ## Agent
 
